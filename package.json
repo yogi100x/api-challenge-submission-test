@@ -1,0 +1,25 @@
+{
+  "name": "elitebuilders-challenge-template",
+  "version": "1.0.0",
+  "description": "EliteBuilders Challenge Template — clone this to create standardized coding challenges",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "jest --verbose --forceExit",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.4.0"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/__tests__/**/*.test.ts"
+    ]
+  },
+  "keywords": ["elitebuilders", "challenge", "template", "coding-challenge"],
+  "license": "MIT"
+}
